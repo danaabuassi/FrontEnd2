@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    background-color: rgb(207, 153, 220);
+
+}
+
+
+img {
+    max-width: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+.info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 100px;
+    border: 3px dashed purple;
+    padding: 2px;
+    background-color: rgba(244, 238, 238, 0.956);
+}
+
+.img h5 {
+    color: rgb(0, 0, 0, 0.5)
+}
+
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: rgb(237, 186, 211);
+
+}
+
+table th {
+    background-color: rgb(131, 4, 131);
+    color: white;
+}
+
+table th,
+table td {
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+td img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+
+}
+
+table thead tr {
+    background-color: rgb(131, 4, 131) !important;
+    color: white;
+
+}
+
+table tr:nth-child(odd) {
+    background-color: rgb(206, 140, 238);
+}
+
+table tr:hover {
+    background-color: rgb(129, 85, 171);
+}
+
+footer {
+    margin: 40px;
+    text-align: center;
+}
+
+.social a {
+    margin: 10px;
+    color: rgb(88, 4, 130);
+    text-decoration: none;
+}
+
+footer a {
+    color: darkmagenta;
+    text-decoration: none;
+}

@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@100..800&display=swap');
+
+
+body {
+    margin: 0;
+    background-color: rgb(251, 210, 217);
+    font-family: "Playpen Sans Arabic", cursive;
+}
+
+img {
+    max-width: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 30px;
+
+}
+
+
+ul a {
+    text-decoration: none;
+    color: rgb(187, 11, 172);
+    transition: all 0.3s ease;
+
+}
+
+.menu a:hover {
+    color: rgb(37, 1, 24);
+}
+
+.msg {
+    background-image: url(../images/fash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 400px;
+    display: flex;
+    align-items: center;
+    color: rgb(243, 198, 160);
+    text-align: center;
+    justify-content: center;
+    padding: 0 60px;
+}
+
+.section1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.about h3 {
+    color: rgb(187, 11, 172);
+}
+
+.images {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 30px;
+    padding-right: 70px;
+}
+
+.section2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.women h3 {
+    color: rgb(187, 11, 172);
+}
+
+.section3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.men h3 {
+    color: rgb(187, 11, 172);
+}
+
+.section4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.discount h3 {
+    color: rgb(187, 11, 172);
+}
+
+.title h2 {
+    color: rgb(187, 11, 172);
+    text-align: center;
+}
+
+.clothes {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+button:hover {
+    background-color: rgb(245, 55, 226);
+}
+
+.imgg {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+
+}
+
+.clothes .imgg img {
+    border-radius: 0%;
+    transition: transform 0.3s ease, border-radius 0.3s ease;
+}
+
+.clothes .imgg img:hover {
+    transform: scale(1.1);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(179, 6, 98);
+}
+
+footer a:hover {
+    color: rgb(65, 64, 64);
+}

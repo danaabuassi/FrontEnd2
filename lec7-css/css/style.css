@@ -1,0 +1,57 @@
+h2 {
+    color: blue;
+    font-size: 30px;
+
+}
+
+#custom {
+    color: chartreuse;
+}
+
+.title {
+    color: coral;
+}
+
+.box span {
+    color: gold;
+}
+
+.box {
+    background-color: aquamarine;
+}
+
+.box>p {
+    color: red;
+}
+
+/* ul li:first-child {
+    color: green;
+} */
+/* ul li:last-child {
+    color: green;
+} */
+
+ul li:nth-child(even) {
+    color: rgb(73, 11, 246);
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 0auto;
+}
+
+table th {
+    background-color: darkmagenta;
+    color: darkblue;
+}
+
+table th,
+table td {
+    padding: 8px
+}
+
+table tr:nth-child(even) {
+    background-color: chartreuse;
+
+}

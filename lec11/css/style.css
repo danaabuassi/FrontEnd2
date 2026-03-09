@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.social {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.facebook {
+    color: blue;
+}
+
+.instegram {
+    color: rgb(188, 17, 88);
+}
+
+.twitter {
+    color: black;
+}
+
+
+.whatsapp {
+    color: green;
+}
+
+.youtube {
+    color: red;
+}
